@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "808132136227",
+    "project_id": "agrolink-9c4c2",
+    "storage_bucket": "agrolink-9c4c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808132136227:android:aee1779d759187339dd096",
+        "android_client_info": {
+          "package_name": "com.agrolink.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGPDB-mfSEaOatzPaQ7l2mzduawqpt7M4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
